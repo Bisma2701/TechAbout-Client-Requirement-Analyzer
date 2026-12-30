@@ -1,0 +1,16 @@
+{
+  "name": "brief-analyzer",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test:briefs": "node tests/run.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
